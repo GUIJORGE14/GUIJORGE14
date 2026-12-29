@@ -1,135 +1,82 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=1883ff&height=120&section=header"/>
+<!-- Cabeçalho -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1883ff&height=100&section=header" alt="Cabeçalho azul" />
 
-
-
-<br>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1883ff&size=35&center=true&vCenter=true&width=1000&lines=Olá,+meu+nome+é+Guilherme+Jorge!;Curso+ADS+na+UNICID;Seja+bem-vindo!+:%29)](https://git.io/typing-svg) 
+<h1 align="center">Guilherme Jorge</h1>
 
 <p align="center">
-  <br>
-  <img width="680" alt="pixel-art-background" src="https://github.com/user-attachments/assets/7b41935a-84ee-4473-a23f-0e36cc96cdc1" />
+  <strong>Data Engineer | Python &amp; SQL | Data Pipelines Orchestration</strong>
 </p>
 
-<br>
+<p align="center">
+  São Paulo, Brasil · Análise e Desenvolvimento de Sistemas — UNICID
+</p>
 
-<br> 
+<p align="center">
+ <a href="https://www.linkedin.com/in/guilherme-jorge14/"><img src="https://img.shields.io/badge/LinkedIn-172B46?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzc5QjhGRiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+  <a href="https://x.com/guidevv"><img src="https://img.shields.io/badge/X-172B46?style=for-the-badge&amp;logo=x&amp;logoColor=79B8FF" alt="X" /></a>
+  <a href="https://www.youtube.com/@guijorge14"><img src="https://img.shields.io/badge/YouTube-172B46?style=for-the-badge&amp;logo=youtube&amp;logoColor=79B8FF" alt="YouTube" /></a>
+</p>
 
-# 🧑🏾‍💻 **`Desenvolvedor de Software/Analista de dados`**
+<p align="center">
+  <img width="620" src="https://github.com/user-attachments/assets/7b41935a-84ee-4473-a23f-0e36cc96cdc1" alt="Estação espacial em pixel art" />
+</p>
 
-<br>
+## Sobre mim
 
-Me chamo Guilherme Jorge, tenho 19 anos e sou natural de São Paulo. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UNICID. Possuo uma base sólida em Python, ando estudando bastante JavaScript, TypeScipt, React, Node.js, SQL e Power BI, aperfeiçoando este meu conhecimento juntamente com o curso CDC, (Comunidade Dev Completo). Estou sempre disposto a aprender e evoluir minhas habilidades. Minha vontade de evoluir profissionalmente e minha curiosidade por resolver problemas me motivam a explorar novas linguagens e ferramentas, sempre em busca de desafios que possam me ensinar algo em troca.
+Sou Guilherme Jorge, engenheiro de dados na $\color{#FF0080}{\text{MARISA}}$ em início de carreira e estudante de Análise e Desenvolvimento de Sistemas na UNICID.
 
-<br>
+Atuo na área de dados no varejo, com foco na construção e sustentação de pipelines, transformação de dados, criação de tabelas, investigação de falhas e melhoria da qualidade das informações.
 
-**Conecte comigo!**
+Tenho interesse em arquitetura de dados, automação e inteligência artificial aplicada à engenharia de dados. Meu objetivo é desenvolver soluções confiáveis, escaláveis e capazes de transformar dados brutos em informações úteis para o negócio.
 
-[![E-mail](https://img.shields.io/badge/-X-000?style=for-the-badge&logo=x&logoColor=1883ff&color:FFF)](https://x.com/guidevv)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=Linkedin&logoColor=1883ff&color:FFF)](https://www.linkedin.com/in/guilherme-jorge14/)
-[![Instagram](https://img.shields.io/badge/-Youtube-000?style=for-the-badge&logo=youtube&logoColor=1883ff&color:FFF)](https://www.youtube.com/@guijorge14)
+## Áreas de atuação
 
+- Engenharia e sustentação de dados
+- Ingestão, transformação e integração de dados (ETL/ELT)
+- Modelagem de dados e arquitetura Lakehouse
+- Monitoramento de pipelines e análise de falhas
+- Qualidade, consistência e validação de dados
+- Automação de processos e integração com APIs
 
---- 
+## Tecnologias
 
-<!-- Dropdown -->
+**Engenharia de dados**
+
+**Engenharia de dados**
+
+![Python](https://img.shields.io/badge/Python-172B46?style=for-the-badge&logo=python&logoColor=79B8FF)
+![SQL](https://img.shields.io/badge/SQL-172B46?style=for-the-badge)
+![Trino](https://img.shields.io/badge/Trino-172B46?style=for-the-badge&logo=trino&logoColor=79B8FF)
+![JupyterLab](https://img.shields.io/badge/JupyterLab-172B46?style=for-the-badge&logo=jupyter&logoColor=79B8FF)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-172B46?style=for-the-badge&logo=apachespark&logoColor=79B8FF)
+![Kubeflow](https://img.shields.io/badge/Kubeflow-172B46?style=for-the-badge)
+
+**Ferramentas e desenvolvimento**
+
+![Git](https://img.shields.io/badge/Git-172B46?style=for-the-badge&logo=git&logoColor=79B8FF)
+![GitHub](https://img.shields.io/badge/GitHub-172B46?style=for-the-badge&logo=github&logoColor=79B8FF)
+![APIs](https://img.shields.io/badge/APIs%20REST-172B46?style=for-the-badge)
+
+## Projetos e estudos
+
+Neste perfil, compartilho projetos e aprendizados relacionados à engenharia de dados, automação, processamento de dados e inteligência artificial.
+
+[Explore meus repositórios →](https://github.com/GUIJORGE14?tab=repositories)
+
+## Atualmente aprofundando
+
+- Arquitetura de dados e boas práticas de engenharia
+- Desenvolvimento de pipelines de ponta a ponta
+- Observabilidade e qualidade de dados
+- Inteligência artificial e Agentes de IA aplicada
+
 <details>
- <summary><strong> 🧑🏾‍💻 Mais sobre mim</strong></summary>
+<summary><strong>Além da tecnologia</strong></summary>
 
-  - 💬 No ano de 2026 estou com o foco total para conquistar minha vaga na aréa de T.I, quero trabalhar com Dados ou Desenvolvimento, ou até mesmo os dois juntos hahahah. Para que isso aconteca, no momento estou matriculado no curso CDC, o principal, que precisei investir meu dinheiro. Me matriculei também na plataforma DIO, para me aprofundar em assuntos do momento, que näo acha com tanta facilidade (gratuito), e semanalmente realizo as aulas de jornada da Hashtag, uma empresa que orquestra aulas gratuitas para pessoas interassadas na aréa de desenvolvimento e dados. E todas elas no final da realizacão do curso, emite-se o certificado de conclusão. Então acredito que todo esse esforco será recompensado no futuro, meu progresso será registrado através do LinkedIn e aqui no GitHub!
+<br>
 
-  - ⚡  Eu gosto de ler, seja um bom livro, mangá ou quadrinhos, além de assistir filmes, jogar e ouvir música! Meu artista preferido é o Tevito! Acredito que nossos interesses pessoais contribuem para uma percepção mais apurada das coisas e para a resolução de problemas.
-
-
+Gosto de ler livros, quadrinhos, assistir filmes, jogar e ouvir música. Também tenho conhecimentos complementares em 
 
 </details>
 
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31fzkr4nm5puvyu573fmwv6sbq4a&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&mode=dark&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
----
-
-
-### 🤖 **Linguagens e Tecnologias**
-
-<br> 
-
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-
-<br/>
-<br/>
-
-
-
-
-
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=1883ff&height=120&section=footer"/>
-
-
-
-
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1883ff&height=100&section=footer" alt="Rodapé azul" />
