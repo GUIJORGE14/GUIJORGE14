@@ -75,7 +75,7 @@ Neste perfil, compartilho projetos e aprendizados relacionados à engenharia de 
 
 <br>
 
-Gosto de ler livros, quadrinhos, assistir filmes, jogar e ouvir música. Também tenho conhecimentos complementares em 
+Gosto de ler livros, quadrinhos, assistir filmes, jogar e ouvir música.
 
 </details>
 
